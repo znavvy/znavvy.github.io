@@ -1,6 +1,6 @@
 {
-  "release_id": "znavvy-release_astro_worktree-20261108234522",
-  "created_at": "2026-11-08T23:45:22.017599+00:00",
+  "release_id": "znavvy-release_astro_worktree-20261114162141",
+  "created_at": "2026-11-14T16:21:41.611321+00:00",
   "target_platform": "Cloudflare Pages",
   "build_contract": {
     "framework": "Astro",
@@ -12,51 +12,48 @@
   },
   "source_package_metrics": {
     "path": "runtime/release_astro_worktree",
-    "total_files": 190,
-    "total_bytes": 12959464,
-    "total_megabytes": 12.36,
+    "total_files": 121,
+    "total_bytes": 4578282,
+    "total_megabytes": 4.37,
     "largest_files": [
       {
-        "bytes": 911088,
-        "file": "public/api/catalog/page_2.json"
+        "bytes": 237612,
+        "file": "public/static/images/NUBIA_A76_5G.webp"
       },
       {
-        "bytes": 799722,
-        "file": "public/api/catalog/page_1.json"
+        "bytes": 194104,
+        "file": "package-lock.json"
       },
       {
-        "bytes": 711540,
-        "file": "public/api/catalog/page_3.json"
+        "bytes": 166548,
+        "file": "public/static/images/Samsung_Galaxy_Tab_S10_Lite.webp"
       },
       {
-        "bytes": 372874,
-        "file": "public/api/products/infinix_hot_70.json"
+        "bytes": 128034,
+        "file": "public/static/images/Victoria_s_Secret_Bombshell_Fine_Fragrance_Mist_250ml.webp"
       },
       {
-        "bytes": 316076,
-        "file": "public/api/products/tecno_camon_50_pro_5g.json"
+        "bytes": 128034,
+        "file": "public/static/images/victoria_s_secret_bombshell_fragrance_mist.webp"
       }
     ]
   },
   "dist_metrics": {
     "path": "runtime/release_astro_worktree/dist",
-    "total_files": 308,
-    "total_bytes": 14262619,
-    "total_megabytes": 13.6,
-    "static_html_routes": 69,
-    "backward_compatible_permalinks": 69,
+    "total_files": 105,
+    "total_bytes": 4456740,
+    "total_megabytes": 4.25,
+    "static_html_routes": 2,
+    "backward_compatible_permalinks": 2,
     "synthetic_fixtures": 0
   },
   "catalog_integrity": {
-    "total_products": 68,
-    "total_offers": 4457,
-    "variant_groups_checked": 3015,
-    "price_source": "pdp_variant (98.6%), breakdown: {'pdp_variant': 4393, 'pdp_product': 64}",
+    "total_products": 1,
+    "total_offers": 5,
+    "variant_groups_checked": 2,
+    "price_source": "pdp_variant (100%)",
     "external_thumbnail_urls": 0,
     "capture_dates": {
-      "2026-11-01": 2867,
-      "2026-11-02": 1293,
-      "2026-11-07": 292,
       "2026-11-08": 5
     },
     "fixed_thumbnails": {
@@ -81,23 +78,15 @@
     },
     "search_index_json": {
       "path": "public/api/search_index.json",
-      "sha256": "5900926b42e31715224b7dcde158dfc78fde7e9a94e086cf149b60963b660d1b"
+      "sha256": "e4d325e4687080d744e86385fe1ed946f1eba2f799a9f7a7240d9220b5c618a7"
     },
     "catalog_page_1": {
       "path": "public/api/catalog/page_1.json",
-      "sha256": "6c137b2c55b05d2c5782df3d177986f258169f703394f20e53e2e5f13b7867c7"
-    },
-    "catalog_page_2": {
-      "path": "public/api/catalog/page_2.json",
-      "sha256": "8ebfb35e0e8353f7273d4435b1f29ee8e595c7bb5f466f16bc46d029b2121adc"
-    },
-    "catalog_page_3": {
-      "path": "public/api/catalog/page_3.json",
-      "sha256": "4958be800a5dd51efa905b426f8064f8faa669dc9cf1e34456729c19893fb4f2"
+      "sha256": "ae6be4038c5ea3d0ba4216abb21d502970f654ef5b7255de06644fc113d373fe"
     },
     "dist_index_html": {
       "path": "dist/index.html",
-      "sha256": "e9e89a3073724c40442b92c86587064386b21b28a6b40ba9526e2657ae725096"
+      "sha256": "5ef563d96962186688683ad409f2043ca947409ca0b433a199954c2c0679d3b0"
     },
     "dist_headers": {
       "path": "dist/_headers",
@@ -107,277 +96,9 @@
       "path": "dist/_redirects",
       "sha256": "f90070e6bd14f03c41916a3ca87c5fa9c1b1c78dab972197c2e65e5e77e24fec"
     },
-    "prod_public_advan_tablet_sketsa_5": {
-      "path": "public/api/products/advan_tablet_sketsa_5.json",
-      "sha256": "ea90ab037474be6bbd5c552e3416de815e4f9ff78dbd5153385b86fb9c4aa3ad"
-    },
-    "prod_public_apple_ipad_pro_m1_11_wifi_only": {
-      "path": "public/api/products/apple_ipad_pro_m1_11_wifi_only.json",
-      "sha256": "defd29175e0f10c509ee97af9213ace4bbbee46c01b2c20f58eab1eb0242dbed"
-    },
-    "prod_public_apple_ipad_pro_m4_5th_gen": {
-      "path": "public/api/products/apple_ipad_pro_m4_5th_gen.json",
-      "sha256": "c05e0ede98b83d82d1ccfe8b2aefa648e5c34e1add46eb52ca8e2d3dbf040d42"
-    },
-    "prod_public_apple_iphone_15": {
-      "path": "public/api/products/Apple_iPhone_15.json",
-      "sha256": "33ff44125255f998473d7b20f3bb2193a584db6e86b945251a580c9f4049d90e"
-    },
-    "prod_public_apple_iphone_17": {
-      "path": "public/api/products/apple_iphone_17.json",
-      "sha256": "c3b00c2271a7c0faf950676c5dfcf1eba55ee654c2a70e5133dba8ba55676935"
-    },
-    "prod_public_epson_workforce_ds_410": {
-      "path": "public/api/products/epson_workforce_ds_410.json",
-      "sha256": "33e21b5e31e845a5fa824417dc57bd7db0a078c009042489e798fd755b540afd"
-    },
-    "prod_public_huawei_matepad_se": {
-      "path": "public/api/products/huawei_matepad_se.json",
-      "sha256": "fb223b52cb46af1c0a531867b81d06c6ba4b604a82367f8cfdd34a8847ca6f92"
-    },
-    "prod_public_infinix_gt_50_pro": {
-      "path": "public/api/products/infinix_gt_50_pro.json",
-      "sha256": "efd7bd86e607ecdae52c668bed5c74765a35605f415bad3d955c0ea19a503c07"
-    },
-    "prod_public_infinix_hot_60i": {
-      "path": "public/api/products/infinix_hot_60i.json",
-      "sha256": "267551cfc5963ad77308eb9800b05b2682b01708d8dd580c65fdcbc79cb685c7"
-    },
-    "prod_public_infinix_hot_70": {
-      "path": "public/api/products/infinix_hot_70.json",
-      "sha256": "43393b07bed6a5dcacdaa7444f324eabd6148af145b17277672ff465b5b8073a"
-    },
-    "prod_public_infinix_note_30": {
-      "path": "public/api/products/infinix_note_30.json",
-      "sha256": "e91aa46783d5af3368c0e5b62b611fad5e42c6b4065cfbacf641820796add083"
-    },
-    "prod_public_infinix_note_60_5g": {
-      "path": "public/api/products/infinix_note_60_5g.json",
-      "sha256": "abf143936ac5ad7200fcfc0c3241346c16260c7acd8701fe169ea5fe0701b091"
-    },
-    "prod_public_infinix_smart_20": {
-      "path": "public/api/products/infinix_smart_20.json",
-      "sha256": "907c6f181379d8bd1c78f7e1a9aee4f282e4c543becc954b1cb754e155806068"
-    },
-    "prod_public_infinix_xpad_30e_lte": {
-      "path": "public/api/products/infinix_xpad_30e_lte.json",
-      "sha256": "8488e9687bbe891b1643246509c535d373bb9c05be7c48ee13433de3a7243295"
-    },
-    "prod_public_ipad_mini_7": {
-      "path": "public/api/products/ipad_mini_7.json",
-      "sha256": "94e581c8f12880f9f2bf1b824b506befac82ebeea809772588796c3f444d1449"
-    },
-    "prod_public_iphone_13": {
-      "path": "public/api/products/iphone_13.json",
-      "sha256": "7e4632c799c0561201ed05a99adba9d0366dd254258b83eedf5fdeb3ab4b4bf2"
-    },
-    "prod_public_iphone_16": {
-      "path": "public/api/products/iphone_16.json",
-      "sha256": "d298f9333a733ae296ebf56d9024cb334a422034315446a19451fa133e532136"
-    },
-    "prod_public_iphone_17e": {
-      "path": "public/api/products/iphone_17e.json",
-      "sha256": "635b164b9de689e68fd243f7ce8ed177fc6a390954f4aa9698e131570a2bd05d"
-    },
-    "prod_public_laptop_hp_envy_x360_14": {
-      "path": "public/api/products/laptop_hp_envy_x360_14.json",
-      "sha256": "1a5f3c2ff69bebffe1c6fefbcb3192dbde34ff1226f95ec1e3e85b1e8a154b08"
-    },
-    "prod_public_lenovo_legion_tab_snapdragon_8_gen_3": {
-      "path": "public/api/products/lenovo_legion_tab_snapdragon_8_gen_3.json",
-      "sha256": "f508220084ab8787a9e8b617c39749d46d9c9be9e6774e779fb3f67a7e94c84b"
-    },
-    "prod_public_lenovo_motorola_moto_pad_60_neo": {
-      "path": "public/api/products/Lenovo_Motorola_Moto_Pad_60_Neo.json",
-      "sha256": "6cf0a39aefb2df8cba900eb0202ce4d3c8d70e2b3ff56f7c924a9b5978f24dc5"
-    },
-    "prod_public_motorola_edge_60_fusion_5g": {
-      "path": "public/api/products/motorola_edge_60_fusion_5g.json",
-      "sha256": "5ee87396ea2f5906758847c613bb007fa12686042318564cceca252bd7af5162"
-    },
-    "prod_public_motorola_edge_60_pro_5g": {
-      "path": "public/api/products/motorola_edge_60_pro_5g.json",
-      "sha256": "fef3714a3263363919717500e73a5ea87fa989986cac18771ba573de2b010bd3"
-    },
-    "prod_public_motorola_g57_power_5g": {
-      "path": "public/api/products/motorola_g57_power_5g.json",
-      "sha256": "5766b3b0c0bcfd1b3c25f2944c4cbd4a0ec0167d646af7a7189e8d6405bc4792"
-    },
-    "prod_public_motorola_g67_power_5g": {
-      "path": "public/api/products/motorola_g67_power_5g.json",
-      "sha256": "72356dc7b3d8dbfaebc0d90d3adf1a4082397af7101884ea02bd0d6d5be385d3"
-    },
-    "prod_public_motorola_moto_g06_power": {
-      "path": "public/api/products/Motorola_Moto_G06_Power.json",
-      "sha256": "d4b89cca8c95814d801aa832ee3366faf0061210015027782907789533802d08"
-    },
-    "prod_public_nubia_a76_5g": {
-      "path": "public/api/products/nubia_a76_5g.json",
-      "sha256": "13540a328a0aebe7485455c7df91eff803310f215bee5c6783ff18a737791839"
-    },
-    "prod_public_oppo_a5i": {
-      "path": "public/api/products/oppo_a5i.json",
-      "sha256": "cac76ca32f9fc6672d4edb32e726c1a11ad49d0f8289f9a399788378d1a76d44"
-    },
-    "prod_public_oppo_find_x9": {
-      "path": "public/api/products/oppo_find_x9.json",
-      "sha256": "d48dadf5b0c65a9e723def091970b4162ac3bc7c9d4a9724a0ba690dc9ea58d7"
-    },
-    "prod_public_oppo_pad_se": {
-      "path": "public/api/products/oppo_pad_se.json",
-      "sha256": "eb5d3bdc17e71c7629bf9275f60e79fbfba3fdf5eb8b1791ea02b40a1ce7d131"
-    },
-    "prod_public_oppo_reno15_5g": {
-      "path": "public/api/products/oppo_reno15_5g.json",
-      "sha256": "53c8c266a979fe3b7397d8bebae3cc46369e9e2185e85612427a03790ca4a563"
-    },
-    "prod_public_pc_rakitan_intel_core_i3_8100": {
-      "path": "public/api/products/pc_rakitan_intel_core_i3_8100.json",
-      "sha256": "1c32715dc5f5a395aec213fb4e8a329c295834091834c66849f290880e61eff0"
-    },
-    "prod_public_poco_x7_pro": {
-      "path": "public/api/products/poco_x7_pro.json",
-      "sha256": "180a09477e8d8cfd9379fcd9b3f0bdddf30c663e54576c99428064c460da73ab"
-    },
-    "prod_public_proyektor_mini_android_portable_130_inch": {
-      "path": "public/api/products/Proyektor_Mini_Android_Portable_130_Inch.json",
-      "sha256": "8ae9df597c53c3755d6acd73c4be763ab4fca7199af8820f186cf4bce214fe00"
-    },
-    "prod_public_realme_14t_5g": {
-      "path": "public/api/products/realme_14t_5g.json",
-      "sha256": "bc2792d1e24866733461213a3484a24a36042a4e529d84cfbb52c2712075ac19"
-    },
-    "prod_public_realme_note_80": {
-      "path": "public/api/products/realme_note_80.json",
-      "sha256": "aac4df6ea23a415f195ed8f5c7eb1f455baea6cb9607db804863998804605a3b"
-    },
     "prod_public_redmi_note_14_5g": {
       "path": "public/api/products/redmi_note_14_5g.json",
-      "sha256": "1b69fd01368968f84cb14165275f4109478b3c38957fbf6f506813052a0ef7eb"
-    },
-    "prod_public_samsung_a05s": {
-      "path": "public/api/products/samsung_a05s.json",
-      "sha256": "9dbc04e6f51f9a3bc88d4f251d251ede8bbabfce95ce13f37619ef2a7a395237"
-    },
-    "prod_public_samsung_galaxy_a07_lte": {
-      "path": "public/api/products/samsung_galaxy_a07_lte.json",
-      "sha256": "c4ce42e00a29afcc321e3f710a2b80783028a2f44d5bcf2d15cd8c8536445787"
-    },
-    "prod_public_samsung_galaxy_a17_5g": {
-      "path": "public/api/products/samsung_galaxy_a17_5g.json",
-      "sha256": "9e0fc7d0a230b874c03fd4711add3026b0b5676b5b82a9ae13805ca66694d12d"
-    },
-    "prod_public_samsung_galaxy_a36": {
-      "path": "public/api/products/samsung_galaxy_a36.json",
-      "sha256": "9c1f277418a1af41d877c2e8a14daf9f600b0e8428d24631ccd86b2474a2dc06"
-    },
-    "prod_public_samsung_galaxy_a37_5g": {
-      "path": "public/api/products/samsung_galaxy_a37_5g.json",
-      "sha256": "94c36b4e8be6804af3bd376afc226e9f64ad8544a4490ccdc6d4bca1d0cc1aec"
-    },
-    "prod_public_samsung_galaxy_a57_5g": {
-      "path": "public/api/products/samsung_galaxy_a57_5g.json",
-      "sha256": "eeedd38ee6a4edaad894a4c912c118d4b4bcaa630ac69ba1609916d68ef4e3d4"
-    },
-    "prod_public_samsung_galaxy_s23_plus": {
-      "path": "public/api/products/samsung_galaxy_s23_plus.json",
-      "sha256": "6edb80a321a461e72a0a8f0e14489c442e87a7d1fb4102124a5c51df0e8f65d8"
-    },
-    "prod_public_samsung_galaxy_s25": {
-      "path": "public/api/products/samsung_galaxy_s25.json",
-      "sha256": "5951dbc62a0e4f849751e5d228af17795e3ee0f2349881339a8760a088081b5f"
-    },
-    "prod_public_samsung_galaxy_tab_s10_fe": {
-      "path": "public/api/products/samsung_galaxy_tab_s10_fe.json",
-      "sha256": "3e695b3e2ffd79077fc52444bdac5a302cb4b0d78b35d1af48a3c5724ae1e2b0"
-    },
-    "prod_public_samsung_galaxy_tab_s10_lite": {
-      "path": "public/api/products/samsung_galaxy_tab_s10_lite.json",
-      "sha256": "074cef81b426a081d8e4cd85b864d6ca4fc509e34097a2651d8fb739a8ec3442"
-    },
-    "prod_public_samsung_galaxy_tab_s9_fe": {
-      "path": "public/api/products/samsung_galaxy_tab_s9_fe.json",
-      "sha256": "87a17617b1706a80942dbe9bddd866f0fd6b2cd19622e707c4f5816b3df754b7"
-    },
-    "prod_public_samsung_galaxy_z_fold_7": {
-      "path": "public/api/products/Samsung_Galaxy_Z_Fold_7.json",
-      "sha256": "127cb05d5eb613b7e3c2cb6d1d6f115feed43985a34e74814a1afbf4687134b9"
-    },
-    "prod_public_samsung_s23_ultra": {
-      "path": "public/api/products/samsung_s23_ultra.json",
-      "sha256": "1f02da67068c564d02973312c58d9b955b5ead6edfb38b7e83ef61f534e4f143"
-    },
-    "prod_public_sandisk_portable_ssd_e30": {
-      "path": "public/api/products/sandisk_portable_ssd_e30.json",
-      "sha256": "a45caa945e147aae41dfc58b82ed47a7887dcad4bb04768ac61daf168bbc0846"
-    },
-    "prod_public_skintific_5x_ceramide_barrier_moisture_gel": {
-      "path": "public/api/products/skintific_5x_ceramide_barrier_moisture_gel.json",
-      "sha256": "b3ed35f8f11dd2ecce81550ad15f2870d0ab584bf44f33c25b7dc14ec9e4d64a"
-    },
-    "prod_public_sony_ps5": {
-      "path": "public/api/products/sony_ps5.json",
-      "sha256": "747040c7ac68c4242ae176fb85c3edd2d10898b95eb13c3d949309d96cfaff4e"
-    },
-    "prod_public_tecno_camon_50": {
-      "path": "public/api/products/tecno_camon_50.json",
-      "sha256": "249d57c02f249e71c37420b9aa3c17c87f0f2c2e4220f541b54056661790b3ab"
-    },
-    "prod_public_tecno_camon_50_pro_5g": {
-      "path": "public/api/products/tecno_camon_50_pro_5g.json",
-      "sha256": "a2449224b2680177035e6611bf33b1e99967f71858cec80147bf5545de2294cf"
-    },
-    "prod_public_tecno_pova_7_5g": {
-      "path": "public/api/products/tecno_pova_7_5g.json",
-      "sha256": "15c8b25b70bb1b968ff2033e21722389b321407e1c87958eff53d6969dc58768"
-    },
-    "prod_public_vivo_v29e_5g": {
-      "path": "public/api/products/vivo_v29e_5g.json",
-      "sha256": "d9e3aa1ef2c6411309a5a78b4935b4541df50b5cd7f93af5d2ef6fa573a6f5ee"
-    },
-    "prod_public_vivo_y19s_pro": {
-      "path": "public/api/products/vivo_y19s_pro.json",
-      "sha256": "e625037779c726d6ad97d2d570d63675af3026f74d10b1259853781abb401492"
-    },
-    "prod_public_vivo_y400": {
-      "path": "public/api/products/vivo_y400.json",
-      "sha256": "b8e026fb8fb8356ddbf7daa08f3b419891a80fef1f6ca3c21d8edeef29469a07"
-    },
-    "prod_public_xiaomi_15t": {
-      "path": "public/api/products/xiaomi_15t.json",
-      "sha256": "a78ddd76b89af798bfa1f5b9773ad3457f6b61c64da98755f236544b52ecb3ca"
-    },
-    "prod_public_xiaomi_17t": {
-      "path": "public/api/products/xiaomi_17t.json",
-      "sha256": "940bee409835426446b7234c835d099a6f215a47e54d497ef26dfc32f8b247bd"
-    },
-    "prod_public_xiaomi_redmi_15": {
-      "path": "public/api/products/xiaomi_redmi_15.json",
-      "sha256": "ef7ebb60c36e1c8c768afae1606d0a13752d7536f09fcb3064f6696fbdbbb701"
-    },
-    "prod_public_xiaomi_redmi_a7_pro": {
-      "path": "public/api/products/xiaomi_redmi_a7_pro.json",
-      "sha256": "e0b2d8e9f920ffd5fc32b6db794559d1994d150ce68e5c36bc261520f1c40a55"
-    },
-    "prod_public_xiaomi_redmi_note_13": {
-      "path": "public/api/products/Xiaomi_Redmi_Note_13.json",
-      "sha256": "47748651838dc6bc605fc4c81189613935f166c836762453e78dde85b863d787"
-    },
-    "prod_public_xiaomi_redmi_note_13_5g": {
-      "path": "public/api/products/xiaomi_redmi_note_13_5g.json",
-      "sha256": "163b67a1c49f7b5ebcd9fc17843be42ab35b7907f0810dcc83128044d6865880"
-    },
-    "prod_public_xiaomi_redmi_note_15": {
-      "path": "public/api/products/Xiaomi_Redmi_Note_15.json",
-      "sha256": "66b9466a2aa60cb1abd4604c338392e891b7656472bf4e14db6d141b7661b8bb"
-    },
-    "prod_public_xiaomi_redmi_pad_2": {
-      "path": "public/api/products/xiaomi_redmi_pad_2.json",
-      "sha256": "de8837f8063df2f2ffea0570cef1cd0bfdec65ada1ab5dee79754545c573df00"
-    },
-    "prod_public_zte_nubia_v80_max": {
-      "path": "public/api/products/zte_nubia_v80_max.json",
-      "sha256": "93792b2d137b6d2d850a02aac43490a7025e4045793cff0b56b7f9a6481c52ea"
+      "sha256": "49a761310788eb8f2e8acbbc79636e3163d7de6f10c9ee0ab1ad13e251d34431"
     },
     "dist::dist/.nojekyll": {
       "path": "dist/.nojekyll",
@@ -395,9 +116,9 @@
       "path": "dist/_astro/client.CogeW73w.js",
       "sha256": "e189c949f0ea9540cdd3a5b2942f4f533ff3056e6019963080622f02b166c981"
     },
-    "bundle_global.d0nnthfv": {
-      "path": "dist/_astro/global.D0NnthFv.css",
-      "sha256": "a2c191ae8b7bb4ae21c10bdd5ff8a9b3a63162d42cc618dc9e416674d046a89b"
+    "bundle_global.djcudy_p": {
+      "path": "dist/_astro/global.DJcudY_P.css",
+      "sha256": "cff607c312480f6142db0bcbc7ad9c080f5f9458ebb0ec39f182f01fcd6caf10"
     },
     "bundle_index.astro_astro_type_script_index_0_lang.b5bi6qpx": {
       "path": "dist/_astro/index.astro_astro_type_script_index_0_lang.B5bi6qpx.js",
@@ -413,847 +134,35 @@
     },
     "dist::dist/api/catalog/page_1.json": {
       "path": "dist/api/catalog/page_1.json",
-      "sha256": "6c137b2c55b05d2c5782df3d177986f258169f703394f20e53e2e5f13b7867c7"
-    },
-    "dist::dist/api/catalog/page_2.json": {
-      "path": "dist/api/catalog/page_2.json",
-      "sha256": "8ebfb35e0e8353f7273d4435b1f29ee8e595c7bb5f466f16bc46d029b2121adc"
-    },
-    "dist::dist/api/catalog/page_3.json": {
-      "path": "dist/api/catalog/page_3.json",
-      "sha256": "4958be800a5dd51efa905b426f8064f8faa669dc9cf1e34456729c19893fb4f2"
+      "sha256": "ae6be4038c5ea3d0ba4216abb21d502970f654ef5b7255de06644fc113d373fe"
     },
     "dist::dist/api/og-preview.png": {
       "path": "dist/api/og-preview.png",
       "sha256": "b6826d70e210647db9a7f4e94103f92ce12dedd16dfc8184419f9fb70b07fe9c"
     },
-    "prod_dist_apple_iphone_15": {
-      "path": "dist/api/products/Apple_iPhone_15.json",
-      "sha256": "33ff44125255f998473d7b20f3bb2193a584db6e86b945251a580c9f4049d90e"
-    },
-    "prod_dist_lenovo_motorola_moto_pad_60_neo": {
-      "path": "dist/api/products/Lenovo_Motorola_Moto_Pad_60_Neo.json",
-      "sha256": "6cf0a39aefb2df8cba900eb0202ce4d3c8d70e2b3ff56f7c924a9b5978f24dc5"
-    },
-    "prod_dist_motorola_moto_g06_power": {
-      "path": "dist/api/products/Motorola_Moto_G06_Power.json",
-      "sha256": "d4b89cca8c95814d801aa832ee3366faf0061210015027782907789533802d08"
-    },
-    "prod_dist_proyektor_mini_android_portable_130_inch": {
-      "path": "dist/api/products/Proyektor_Mini_Android_Portable_130_Inch.json",
-      "sha256": "8ae9df597c53c3755d6acd73c4be763ab4fca7199af8820f186cf4bce214fe00"
-    },
-    "prod_dist_samsung_galaxy_z_fold_7": {
-      "path": "dist/api/products/Samsung_Galaxy_Z_Fold_7.json",
-      "sha256": "127cb05d5eb613b7e3c2cb6d1d6f115feed43985a34e74814a1afbf4687134b9"
-    },
-    "prod_dist_xiaomi_redmi_note_13": {
-      "path": "dist/api/products/Xiaomi_Redmi_Note_13.json",
-      "sha256": "47748651838dc6bc605fc4c81189613935f166c836762453e78dde85b863d787"
-    },
-    "prod_dist_xiaomi_redmi_note_15": {
-      "path": "dist/api/products/Xiaomi_Redmi_Note_15.json",
-      "sha256": "66b9466a2aa60cb1abd4604c338392e891b7656472bf4e14db6d141b7661b8bb"
-    },
-    "prod_dist_advan_tablet_sketsa_5": {
-      "path": "dist/api/products/advan_tablet_sketsa_5.json",
-      "sha256": "ea90ab037474be6bbd5c552e3416de815e4f9ff78dbd5153385b86fb9c4aa3ad"
-    },
-    "prod_dist_apple_ipad_pro_m1_11_wifi_only": {
-      "path": "dist/api/products/apple_ipad_pro_m1_11_wifi_only.json",
-      "sha256": "defd29175e0f10c509ee97af9213ace4bbbee46c01b2c20f58eab1eb0242dbed"
-    },
-    "prod_dist_apple_ipad_pro_m4_5th_gen": {
-      "path": "dist/api/products/apple_ipad_pro_m4_5th_gen.json",
-      "sha256": "c05e0ede98b83d82d1ccfe8b2aefa648e5c34e1add46eb52ca8e2d3dbf040d42"
-    },
-    "prod_dist_apple_iphone_17": {
-      "path": "dist/api/products/apple_iphone_17.json",
-      "sha256": "c3b00c2271a7c0faf950676c5dfcf1eba55ee654c2a70e5133dba8ba55676935"
-    },
-    "prod_dist_epson_workforce_ds_410": {
-      "path": "dist/api/products/epson_workforce_ds_410.json",
-      "sha256": "33e21b5e31e845a5fa824417dc57bd7db0a078c009042489e798fd755b540afd"
-    },
-    "prod_dist_huawei_matepad_se": {
-      "path": "dist/api/products/huawei_matepad_se.json",
-      "sha256": "fb223b52cb46af1c0a531867b81d06c6ba4b604a82367f8cfdd34a8847ca6f92"
-    },
-    "prod_dist_infinix_gt_50_pro": {
-      "path": "dist/api/products/infinix_gt_50_pro.json",
-      "sha256": "efd7bd86e607ecdae52c668bed5c74765a35605f415bad3d955c0ea19a503c07"
-    },
-    "prod_dist_infinix_hot_60i": {
-      "path": "dist/api/products/infinix_hot_60i.json",
-      "sha256": "267551cfc5963ad77308eb9800b05b2682b01708d8dd580c65fdcbc79cb685c7"
-    },
-    "prod_dist_infinix_hot_70": {
-      "path": "dist/api/products/infinix_hot_70.json",
-      "sha256": "43393b07bed6a5dcacdaa7444f324eabd6148af145b17277672ff465b5b8073a"
-    },
-    "prod_dist_infinix_note_30": {
-      "path": "dist/api/products/infinix_note_30.json",
-      "sha256": "e91aa46783d5af3368c0e5b62b611fad5e42c6b4065cfbacf641820796add083"
-    },
-    "prod_dist_infinix_note_60_5g": {
-      "path": "dist/api/products/infinix_note_60_5g.json",
-      "sha256": "abf143936ac5ad7200fcfc0c3241346c16260c7acd8701fe169ea5fe0701b091"
-    },
-    "prod_dist_infinix_smart_20": {
-      "path": "dist/api/products/infinix_smart_20.json",
-      "sha256": "907c6f181379d8bd1c78f7e1a9aee4f282e4c543becc954b1cb754e155806068"
-    },
-    "prod_dist_infinix_xpad_30e_lte": {
-      "path": "dist/api/products/infinix_xpad_30e_lte.json",
-      "sha256": "8488e9687bbe891b1643246509c535d373bb9c05be7c48ee13433de3a7243295"
-    },
-    "prod_dist_ipad_mini_7": {
-      "path": "dist/api/products/ipad_mini_7.json",
-      "sha256": "94e581c8f12880f9f2bf1b824b506befac82ebeea809772588796c3f444d1449"
-    },
-    "prod_dist_iphone_13": {
-      "path": "dist/api/products/iphone_13.json",
-      "sha256": "7e4632c799c0561201ed05a99adba9d0366dd254258b83eedf5fdeb3ab4b4bf2"
-    },
-    "prod_dist_iphone_16": {
-      "path": "dist/api/products/iphone_16.json",
-      "sha256": "d298f9333a733ae296ebf56d9024cb334a422034315446a19451fa133e532136"
-    },
-    "prod_dist_iphone_17e": {
-      "path": "dist/api/products/iphone_17e.json",
-      "sha256": "635b164b9de689e68fd243f7ce8ed177fc6a390954f4aa9698e131570a2bd05d"
-    },
-    "prod_dist_laptop_hp_envy_x360_14": {
-      "path": "dist/api/products/laptop_hp_envy_x360_14.json",
-      "sha256": "1a5f3c2ff69bebffe1c6fefbcb3192dbde34ff1226f95ec1e3e85b1e8a154b08"
-    },
-    "prod_dist_lenovo_legion_tab_snapdragon_8_gen_3": {
-      "path": "dist/api/products/lenovo_legion_tab_snapdragon_8_gen_3.json",
-      "sha256": "f508220084ab8787a9e8b617c39749d46d9c9be9e6774e779fb3f67a7e94c84b"
-    },
-    "prod_dist_motorola_edge_60_fusion_5g": {
-      "path": "dist/api/products/motorola_edge_60_fusion_5g.json",
-      "sha256": "5ee87396ea2f5906758847c613bb007fa12686042318564cceca252bd7af5162"
-    },
-    "prod_dist_motorola_edge_60_pro_5g": {
-      "path": "dist/api/products/motorola_edge_60_pro_5g.json",
-      "sha256": "fef3714a3263363919717500e73a5ea87fa989986cac18771ba573de2b010bd3"
-    },
-    "prod_dist_motorola_g57_power_5g": {
-      "path": "dist/api/products/motorola_g57_power_5g.json",
-      "sha256": "5766b3b0c0bcfd1b3c25f2944c4cbd4a0ec0167d646af7a7189e8d6405bc4792"
-    },
-    "prod_dist_motorola_g67_power_5g": {
-      "path": "dist/api/products/motorola_g67_power_5g.json",
-      "sha256": "72356dc7b3d8dbfaebc0d90d3adf1a4082397af7101884ea02bd0d6d5be385d3"
-    },
-    "prod_dist_nubia_a76_5g": {
-      "path": "dist/api/products/nubia_a76_5g.json",
-      "sha256": "13540a328a0aebe7485455c7df91eff803310f215bee5c6783ff18a737791839"
-    },
-    "prod_dist_oppo_a5i": {
-      "path": "dist/api/products/oppo_a5i.json",
-      "sha256": "cac76ca32f9fc6672d4edb32e726c1a11ad49d0f8289f9a399788378d1a76d44"
-    },
-    "prod_dist_oppo_find_x9": {
-      "path": "dist/api/products/oppo_find_x9.json",
-      "sha256": "d48dadf5b0c65a9e723def091970b4162ac3bc7c9d4a9724a0ba690dc9ea58d7"
-    },
-    "prod_dist_oppo_pad_se": {
-      "path": "dist/api/products/oppo_pad_se.json",
-      "sha256": "eb5d3bdc17e71c7629bf9275f60e79fbfba3fdf5eb8b1791ea02b40a1ce7d131"
-    },
-    "prod_dist_oppo_reno15_5g": {
-      "path": "dist/api/products/oppo_reno15_5g.json",
-      "sha256": "53c8c266a979fe3b7397d8bebae3cc46369e9e2185e85612427a03790ca4a563"
-    },
-    "prod_dist_pc_rakitan_intel_core_i3_8100": {
-      "path": "dist/api/products/pc_rakitan_intel_core_i3_8100.json",
-      "sha256": "1c32715dc5f5a395aec213fb4e8a329c295834091834c66849f290880e61eff0"
-    },
-    "prod_dist_poco_x7_pro": {
-      "path": "dist/api/products/poco_x7_pro.json",
-      "sha256": "180a09477e8d8cfd9379fcd9b3f0bdddf30c663e54576c99428064c460da73ab"
-    },
-    "prod_dist_realme_14t_5g": {
-      "path": "dist/api/products/realme_14t_5g.json",
-      "sha256": "bc2792d1e24866733461213a3484a24a36042a4e529d84cfbb52c2712075ac19"
-    },
-    "prod_dist_realme_note_80": {
-      "path": "dist/api/products/realme_note_80.json",
-      "sha256": "aac4df6ea23a415f195ed8f5c7eb1f455baea6cb9607db804863998804605a3b"
-    },
     "prod_dist_redmi_note_14_5g": {
       "path": "dist/api/products/redmi_note_14_5g.json",
-      "sha256": "1b69fd01368968f84cb14165275f4109478b3c38957fbf6f506813052a0ef7eb"
-    },
-    "prod_dist_samsung_a05s": {
-      "path": "dist/api/products/samsung_a05s.json",
-      "sha256": "9dbc04e6f51f9a3bc88d4f251d251ede8bbabfce95ce13f37619ef2a7a395237"
-    },
-    "prod_dist_samsung_galaxy_a07_lte": {
-      "path": "dist/api/products/samsung_galaxy_a07_lte.json",
-      "sha256": "c4ce42e00a29afcc321e3f710a2b80783028a2f44d5bcf2d15cd8c8536445787"
-    },
-    "prod_dist_samsung_galaxy_a17_5g": {
-      "path": "dist/api/products/samsung_galaxy_a17_5g.json",
-      "sha256": "9e0fc7d0a230b874c03fd4711add3026b0b5676b5b82a9ae13805ca66694d12d"
-    },
-    "prod_dist_samsung_galaxy_a36": {
-      "path": "dist/api/products/samsung_galaxy_a36.json",
-      "sha256": "9c1f277418a1af41d877c2e8a14daf9f600b0e8428d24631ccd86b2474a2dc06"
-    },
-    "prod_dist_samsung_galaxy_a37_5g": {
-      "path": "dist/api/products/samsung_galaxy_a37_5g.json",
-      "sha256": "94c36b4e8be6804af3bd376afc226e9f64ad8544a4490ccdc6d4bca1d0cc1aec"
-    },
-    "prod_dist_samsung_galaxy_a57_5g": {
-      "path": "dist/api/products/samsung_galaxy_a57_5g.json",
-      "sha256": "eeedd38ee6a4edaad894a4c912c118d4b4bcaa630ac69ba1609916d68ef4e3d4"
-    },
-    "prod_dist_samsung_galaxy_s23_plus": {
-      "path": "dist/api/products/samsung_galaxy_s23_plus.json",
-      "sha256": "6edb80a321a461e72a0a8f0e14489c442e87a7d1fb4102124a5c51df0e8f65d8"
-    },
-    "prod_dist_samsung_galaxy_s25": {
-      "path": "dist/api/products/samsung_galaxy_s25.json",
-      "sha256": "5951dbc62a0e4f849751e5d228af17795e3ee0f2349881339a8760a088081b5f"
-    },
-    "prod_dist_samsung_galaxy_tab_s10_fe": {
-      "path": "dist/api/products/samsung_galaxy_tab_s10_fe.json",
-      "sha256": "3e695b3e2ffd79077fc52444bdac5a302cb4b0d78b35d1af48a3c5724ae1e2b0"
-    },
-    "prod_dist_samsung_galaxy_tab_s10_lite": {
-      "path": "dist/api/products/samsung_galaxy_tab_s10_lite.json",
-      "sha256": "074cef81b426a081d8e4cd85b864d6ca4fc509e34097a2651d8fb739a8ec3442"
-    },
-    "prod_dist_samsung_galaxy_tab_s9_fe": {
-      "path": "dist/api/products/samsung_galaxy_tab_s9_fe.json",
-      "sha256": "87a17617b1706a80942dbe9bddd866f0fd6b2cd19622e707c4f5816b3df754b7"
-    },
-    "prod_dist_samsung_s23_ultra": {
-      "path": "dist/api/products/samsung_s23_ultra.json",
-      "sha256": "1f02da67068c564d02973312c58d9b955b5ead6edfb38b7e83ef61f534e4f143"
-    },
-    "prod_dist_sandisk_portable_ssd_e30": {
-      "path": "dist/api/products/sandisk_portable_ssd_e30.json",
-      "sha256": "a45caa945e147aae41dfc58b82ed47a7887dcad4bb04768ac61daf168bbc0846"
-    },
-    "prod_dist_skintific_5x_ceramide_barrier_moisture_gel": {
-      "path": "dist/api/products/skintific_5x_ceramide_barrier_moisture_gel.json",
-      "sha256": "b3ed35f8f11dd2ecce81550ad15f2870d0ab584bf44f33c25b7dc14ec9e4d64a"
-    },
-    "prod_dist_sony_ps5": {
-      "path": "dist/api/products/sony_ps5.json",
-      "sha256": "747040c7ac68c4242ae176fb85c3edd2d10898b95eb13c3d949309d96cfaff4e"
-    },
-    "prod_dist_tecno_camon_50": {
-      "path": "dist/api/products/tecno_camon_50.json",
-      "sha256": "249d57c02f249e71c37420b9aa3c17c87f0f2c2e4220f541b54056661790b3ab"
-    },
-    "prod_dist_tecno_camon_50_pro_5g": {
-      "path": "dist/api/products/tecno_camon_50_pro_5g.json",
-      "sha256": "a2449224b2680177035e6611bf33b1e99967f71858cec80147bf5545de2294cf"
-    },
-    "prod_dist_tecno_pova_7_5g": {
-      "path": "dist/api/products/tecno_pova_7_5g.json",
-      "sha256": "15c8b25b70bb1b968ff2033e21722389b321407e1c87958eff53d6969dc58768"
-    },
-    "prod_dist_vivo_v29e_5g": {
-      "path": "dist/api/products/vivo_v29e_5g.json",
-      "sha256": "d9e3aa1ef2c6411309a5a78b4935b4541df50b5cd7f93af5d2ef6fa573a6f5ee"
-    },
-    "prod_dist_vivo_y19s_pro": {
-      "path": "dist/api/products/vivo_y19s_pro.json",
-      "sha256": "e625037779c726d6ad97d2d570d63675af3026f74d10b1259853781abb401492"
-    },
-    "prod_dist_vivo_y400": {
-      "path": "dist/api/products/vivo_y400.json",
-      "sha256": "b8e026fb8fb8356ddbf7daa08f3b419891a80fef1f6ca3c21d8edeef29469a07"
-    },
-    "prod_dist_xiaomi_15t": {
-      "path": "dist/api/products/xiaomi_15t.json",
-      "sha256": "a78ddd76b89af798bfa1f5b9773ad3457f6b61c64da98755f236544b52ecb3ca"
-    },
-    "prod_dist_xiaomi_17t": {
-      "path": "dist/api/products/xiaomi_17t.json",
-      "sha256": "940bee409835426446b7234c835d099a6f215a47e54d497ef26dfc32f8b247bd"
-    },
-    "prod_dist_xiaomi_redmi_15": {
-      "path": "dist/api/products/xiaomi_redmi_15.json",
-      "sha256": "ef7ebb60c36e1c8c768afae1606d0a13752d7536f09fcb3064f6696fbdbbb701"
-    },
-    "prod_dist_xiaomi_redmi_a7_pro": {
-      "path": "dist/api/products/xiaomi_redmi_a7_pro.json",
-      "sha256": "e0b2d8e9f920ffd5fc32b6db794559d1994d150ce68e5c36bc261520f1c40a55"
-    },
-    "prod_dist_xiaomi_redmi_note_13_5g": {
-      "path": "dist/api/products/xiaomi_redmi_note_13_5g.json",
-      "sha256": "163b67a1c49f7b5ebcd9fc17843be42ab35b7907f0810dcc83128044d6865880"
-    },
-    "prod_dist_xiaomi_redmi_pad_2": {
-      "path": "dist/api/products/xiaomi_redmi_pad_2.json",
-      "sha256": "de8837f8063df2f2ffea0570cef1cd0bfdec65ada1ab5dee79754545c573df00"
-    },
-    "prod_dist_zte_nubia_v80_max": {
-      "path": "dist/api/products/zte_nubia_v80_max.json",
-      "sha256": "93792b2d137b6d2d850a02aac43490a7025e4045793cff0b56b7f9a6481c52ea"
+      "sha256": "49a761310788eb8f2e8acbbc79636e3163d7de6f10c9ee0ab1ad13e251d34431"
     },
     "dist::dist/api/search_index.json": {
       "path": "dist/api/search_index.json",
-      "sha256": "5900926b42e31715224b7dcde158dfc78fde7e9a94e086cf149b60963b660d1b"
+      "sha256": "e4d325e4687080d744e86385fe1ed946f1eba2f799a9f7a7240d9220b5c618a7"
     },
     "dist::dist/og-preview.png": {
       "path": "dist/og-preview.png",
       "sha256": "b6826d70e210647db9a7f4e94103f92ce12dedd16dfc8184419f9fb70b07fe9c"
     },
-    "dist::dist/product/Apple_iPhone_15.html": {
-      "path": "dist/product/Apple_iPhone_15.html",
-      "sha256": "f4e7c424bd4e30163d638472d6290a78f48f86a55b81e87a989a9a5959b54f7a"
-    },
-    "dist::dist/product/Apple_iPhone_15/index.html": {
-      "path": "dist/product/Apple_iPhone_15/index.html",
-      "sha256": "f4e7c424bd4e30163d638472d6290a78f48f86a55b81e87a989a9a5959b54f7a"
-    },
-    "dist::dist/product/Lenovo_Motorola_Moto_Pad_60_Neo.html": {
-      "path": "dist/product/Lenovo_Motorola_Moto_Pad_60_Neo.html",
-      "sha256": "f29326eaf2ed9ebea4b86da9b443debf98719a1c564c04a8a5be8face02f5847"
-    },
-    "dist::dist/product/Lenovo_Motorola_Moto_Pad_60_Neo/index.html": {
-      "path": "dist/product/Lenovo_Motorola_Moto_Pad_60_Neo/index.html",
-      "sha256": "f29326eaf2ed9ebea4b86da9b443debf98719a1c564c04a8a5be8face02f5847"
-    },
-    "dist::dist/product/Motorola_Moto_G06_Power.html": {
-      "path": "dist/product/Motorola_Moto_G06_Power.html",
-      "sha256": "45499cb8c4aae2d5e265513f17e4b3400bf3523077b548c4c3cbfdbe427c730b"
-    },
-    "dist::dist/product/Motorola_Moto_G06_Power/index.html": {
-      "path": "dist/product/Motorola_Moto_G06_Power/index.html",
-      "sha256": "45499cb8c4aae2d5e265513f17e4b3400bf3523077b548c4c3cbfdbe427c730b"
-    },
-    "dist::dist/product/Proyektor_Mini_Android_Portable_130_Inch.html": {
-      "path": "dist/product/Proyektor_Mini_Android_Portable_130_Inch.html",
-      "sha256": "1154c22898e1caac229525594de9586981694c03b2345a7e1e9ed9b72bac402e"
-    },
-    "dist::dist/product/Proyektor_Mini_Android_Portable_130_Inch/index.html": {
-      "path": "dist/product/Proyektor_Mini_Android_Portable_130_Inch/index.html",
-      "sha256": "1154c22898e1caac229525594de9586981694c03b2345a7e1e9ed9b72bac402e"
-    },
-    "dist::dist/product/Samsung_Galaxy_Z_Fold_7.html": {
-      "path": "dist/product/Samsung_Galaxy_Z_Fold_7.html",
-      "sha256": "edd76aeab965142b6c800442b511d9d2eb95b62b29adb0022b4a1bde89e5a87b"
-    },
-    "dist::dist/product/Samsung_Galaxy_Z_Fold_7/index.html": {
-      "path": "dist/product/Samsung_Galaxy_Z_Fold_7/index.html",
-      "sha256": "edd76aeab965142b6c800442b511d9d2eb95b62b29adb0022b4a1bde89e5a87b"
-    },
-    "dist::dist/product/Xiaomi_Redmi_Note_13.html": {
-      "path": "dist/product/Xiaomi_Redmi_Note_13.html",
-      "sha256": "85c4175fd9d5e25b8a045f626f53341a0d4967cad1c15a9f0c981d15c8fac7b9"
-    },
-    "dist::dist/product/Xiaomi_Redmi_Note_13/index.html": {
-      "path": "dist/product/Xiaomi_Redmi_Note_13/index.html",
-      "sha256": "85c4175fd9d5e25b8a045f626f53341a0d4967cad1c15a9f0c981d15c8fac7b9"
-    },
-    "dist::dist/product/Xiaomi_Redmi_Note_15.html": {
-      "path": "dist/product/Xiaomi_Redmi_Note_15.html",
-      "sha256": "a38963f58e85e3779ee6cae7f85149e623c29f540f701a63f24b1c377dd5d305"
-    },
-    "dist::dist/product/Xiaomi_Redmi_Note_15/index.html": {
-      "path": "dist/product/Xiaomi_Redmi_Note_15/index.html",
-      "sha256": "a38963f58e85e3779ee6cae7f85149e623c29f540f701a63f24b1c377dd5d305"
-    },
-    "dist::dist/product/advan_tablet_sketsa_5.html": {
-      "path": "dist/product/advan_tablet_sketsa_5.html",
-      "sha256": "b2264425f48b7fcc2190537bc4bdeee76629ab4c9cb98df1168b840caef5a348"
-    },
-    "dist::dist/product/advan_tablet_sketsa_5/index.html": {
-      "path": "dist/product/advan_tablet_sketsa_5/index.html",
-      "sha256": "b2264425f48b7fcc2190537bc4bdeee76629ab4c9cb98df1168b840caef5a348"
-    },
-    "dist::dist/product/apple_ipad_pro_m1_11_wifi_only.html": {
-      "path": "dist/product/apple_ipad_pro_m1_11_wifi_only.html",
-      "sha256": "ec4c6b26ae825747cb13ed3469433c3c41ecdffe3080cbee5d829fdf5f3a7d27"
-    },
-    "dist::dist/product/apple_ipad_pro_m1_11_wifi_only/index.html": {
-      "path": "dist/product/apple_ipad_pro_m1_11_wifi_only/index.html",
-      "sha256": "ec4c6b26ae825747cb13ed3469433c3c41ecdffe3080cbee5d829fdf5f3a7d27"
-    },
-    "dist::dist/product/apple_ipad_pro_m4_5th_gen.html": {
-      "path": "dist/product/apple_ipad_pro_m4_5th_gen.html",
-      "sha256": "b2e454cf8c1e09d3adee4990bbdabd8342582cf9bb64d5b353b968707867d9c4"
-    },
-    "dist::dist/product/apple_ipad_pro_m4_5th_gen/index.html": {
-      "path": "dist/product/apple_ipad_pro_m4_5th_gen/index.html",
-      "sha256": "b2e454cf8c1e09d3adee4990bbdabd8342582cf9bb64d5b353b968707867d9c4"
-    },
-    "dist::dist/product/apple_iphone_17.html": {
-      "path": "dist/product/apple_iphone_17.html",
-      "sha256": "a386cda9d0700a29dceb1fdd5d1816c4a2773d736fb9160bb3b5db9c8906a39a"
-    },
-    "dist::dist/product/apple_iphone_17/index.html": {
-      "path": "dist/product/apple_iphone_17/index.html",
-      "sha256": "a386cda9d0700a29dceb1fdd5d1816c4a2773d736fb9160bb3b5db9c8906a39a"
-    },
-    "dist::dist/product/epson_workforce_ds_410.html": {
-      "path": "dist/product/epson_workforce_ds_410.html",
-      "sha256": "73be901c90469da3cef1ab4177b025aa65b71d3ec8d6370f25dd604ed1199b00"
-    },
-    "dist::dist/product/epson_workforce_ds_410/index.html": {
-      "path": "dist/product/epson_workforce_ds_410/index.html",
-      "sha256": "73be901c90469da3cef1ab4177b025aa65b71d3ec8d6370f25dd604ed1199b00"
-    },
-    "dist::dist/product/huawei_matepad_se.html": {
-      "path": "dist/product/huawei_matepad_se.html",
-      "sha256": "9fb18dcd792e64909c8acb82591451d025f751a9a446ceaaee2b47dc118f84f5"
-    },
-    "dist::dist/product/huawei_matepad_se/index.html": {
-      "path": "dist/product/huawei_matepad_se/index.html",
-      "sha256": "9fb18dcd792e64909c8acb82591451d025f751a9a446ceaaee2b47dc118f84f5"
-    },
     "dist::dist/product/index.html": {
       "path": "dist/product/index.html",
-      "sha256": "b1e413d5f7a0ea0c34b960f30043b449fdef489ce0612104e5aebe58872f8ae1"
-    },
-    "dist::dist/product/infinix_gt_50_pro.html": {
-      "path": "dist/product/infinix_gt_50_pro.html",
-      "sha256": "08fd877ff891d843a28a6402de70ce8dd4f3ba32139eea35ece541277f93859d"
-    },
-    "dist::dist/product/infinix_gt_50_pro/index.html": {
-      "path": "dist/product/infinix_gt_50_pro/index.html",
-      "sha256": "08fd877ff891d843a28a6402de70ce8dd4f3ba32139eea35ece541277f93859d"
-    },
-    "dist::dist/product/infinix_hot_60i.html": {
-      "path": "dist/product/infinix_hot_60i.html",
-      "sha256": "37ee5bececf3a29782197040bd9cd015f7b42e94df85a6717a982d566211797a"
-    },
-    "dist::dist/product/infinix_hot_60i/index.html": {
-      "path": "dist/product/infinix_hot_60i/index.html",
-      "sha256": "37ee5bececf3a29782197040bd9cd015f7b42e94df85a6717a982d566211797a"
-    },
-    "dist::dist/product/infinix_hot_70.html": {
-      "path": "dist/product/infinix_hot_70.html",
-      "sha256": "a7bb0f08776b5d8f1a6b6755cc3f3efaa8b7b5a36c2a92de4b4d4723c1c7fdd0"
-    },
-    "dist::dist/product/infinix_hot_70/index.html": {
-      "path": "dist/product/infinix_hot_70/index.html",
-      "sha256": "a7bb0f08776b5d8f1a6b6755cc3f3efaa8b7b5a36c2a92de4b4d4723c1c7fdd0"
-    },
-    "dist::dist/product/infinix_note_30.html": {
-      "path": "dist/product/infinix_note_30.html",
-      "sha256": "d511d57e49835f7ce596ca0c098ce9d3047c933f4ad6c34bc058ae99b9ad414d"
-    },
-    "dist::dist/product/infinix_note_30/index.html": {
-      "path": "dist/product/infinix_note_30/index.html",
-      "sha256": "d511d57e49835f7ce596ca0c098ce9d3047c933f4ad6c34bc058ae99b9ad414d"
-    },
-    "dist::dist/product/infinix_note_60_5g.html": {
-      "path": "dist/product/infinix_note_60_5g.html",
-      "sha256": "187e9a27f0774e4e8321da2064b70f2c89c2325845d32367b3ac5b26617cfdc3"
-    },
-    "dist::dist/product/infinix_note_60_5g/index.html": {
-      "path": "dist/product/infinix_note_60_5g/index.html",
-      "sha256": "187e9a27f0774e4e8321da2064b70f2c89c2325845d32367b3ac5b26617cfdc3"
-    },
-    "dist::dist/product/infinix_smart_20.html": {
-      "path": "dist/product/infinix_smart_20.html",
-      "sha256": "d8609f20ba273f25d74e6ae2efce3dbcb24edb4c5b4c7a8fef4ddc3930164a90"
-    },
-    "dist::dist/product/infinix_smart_20/index.html": {
-      "path": "dist/product/infinix_smart_20/index.html",
-      "sha256": "d8609f20ba273f25d74e6ae2efce3dbcb24edb4c5b4c7a8fef4ddc3930164a90"
-    },
-    "dist::dist/product/infinix_xpad_30e_lte.html": {
-      "path": "dist/product/infinix_xpad_30e_lte.html",
-      "sha256": "c7e3682065f03727040ce27177cb2d5d9b0f922fd1dad3140f8f49d629211cd4"
-    },
-    "dist::dist/product/infinix_xpad_30e_lte/index.html": {
-      "path": "dist/product/infinix_xpad_30e_lte/index.html",
-      "sha256": "c7e3682065f03727040ce27177cb2d5d9b0f922fd1dad3140f8f49d629211cd4"
-    },
-    "dist::dist/product/ipad_mini_7.html": {
-      "path": "dist/product/ipad_mini_7.html",
-      "sha256": "8d6b11b6c0950d857351d713e0bbc12713075e35e1d78e1d38cfa43cafd1af0b"
-    },
-    "dist::dist/product/ipad_mini_7/index.html": {
-      "path": "dist/product/ipad_mini_7/index.html",
-      "sha256": "8d6b11b6c0950d857351d713e0bbc12713075e35e1d78e1d38cfa43cafd1af0b"
-    },
-    "dist::dist/product/iphone_13.html": {
-      "path": "dist/product/iphone_13.html",
-      "sha256": "e09719a23b723b720878854213a3fee2686035c3f3919fae1e5ae552eb4a8d98"
-    },
-    "dist::dist/product/iphone_13/index.html": {
-      "path": "dist/product/iphone_13/index.html",
-      "sha256": "e09719a23b723b720878854213a3fee2686035c3f3919fae1e5ae552eb4a8d98"
-    },
-    "dist::dist/product/iphone_16.html": {
-      "path": "dist/product/iphone_16.html",
-      "sha256": "f326a2f06cb475175d9074e56dc8424cd729685c1b69ff158354fa998687905a"
-    },
-    "dist::dist/product/iphone_16/index.html": {
-      "path": "dist/product/iphone_16/index.html",
-      "sha256": "f326a2f06cb475175d9074e56dc8424cd729685c1b69ff158354fa998687905a"
-    },
-    "dist::dist/product/iphone_17e.html": {
-      "path": "dist/product/iphone_17e.html",
-      "sha256": "a9e335a8eae834d84719e4cb28c3d65a730807f7695302af12a4ec0e5d95b7ae"
-    },
-    "dist::dist/product/iphone_17e/index.html": {
-      "path": "dist/product/iphone_17e/index.html",
-      "sha256": "a9e335a8eae834d84719e4cb28c3d65a730807f7695302af12a4ec0e5d95b7ae"
-    },
-    "dist::dist/product/laptop_hp_envy_x360_14.html": {
-      "path": "dist/product/laptop_hp_envy_x360_14.html",
-      "sha256": "967962c132b0a348f40376c0296ca59715953638fbe665a27607a874d2fdcb03"
-    },
-    "dist::dist/product/laptop_hp_envy_x360_14/index.html": {
-      "path": "dist/product/laptop_hp_envy_x360_14/index.html",
-      "sha256": "967962c132b0a348f40376c0296ca59715953638fbe665a27607a874d2fdcb03"
-    },
-    "dist::dist/product/lenovo_legion_tab_snapdragon_8_gen_3.html": {
-      "path": "dist/product/lenovo_legion_tab_snapdragon_8_gen_3.html",
-      "sha256": "02968958b81038c37aca2b6787bed5eb2991a86ac2623d8c1a85f432b715693a"
-    },
-    "dist::dist/product/lenovo_legion_tab_snapdragon_8_gen_3/index.html": {
-      "path": "dist/product/lenovo_legion_tab_snapdragon_8_gen_3/index.html",
-      "sha256": "02968958b81038c37aca2b6787bed5eb2991a86ac2623d8c1a85f432b715693a"
-    },
-    "dist::dist/product/motorola_edge_60_fusion_5g.html": {
-      "path": "dist/product/motorola_edge_60_fusion_5g.html",
-      "sha256": "9df00160cc126df834993685b1d8bc7d24bb113b2dcf567dfdcef0e7e1f7764b"
-    },
-    "dist::dist/product/motorola_edge_60_fusion_5g/index.html": {
-      "path": "dist/product/motorola_edge_60_fusion_5g/index.html",
-      "sha256": "9df00160cc126df834993685b1d8bc7d24bb113b2dcf567dfdcef0e7e1f7764b"
-    },
-    "dist::dist/product/motorola_edge_60_pro_5g.html": {
-      "path": "dist/product/motorola_edge_60_pro_5g.html",
-      "sha256": "f02f41cf0cf029f4cdc770eb960267e0236b306eb1197649e9f0673cddd8ef95"
-    },
-    "dist::dist/product/motorola_edge_60_pro_5g/index.html": {
-      "path": "dist/product/motorola_edge_60_pro_5g/index.html",
-      "sha256": "f02f41cf0cf029f4cdc770eb960267e0236b306eb1197649e9f0673cddd8ef95"
-    },
-    "dist::dist/product/motorola_g57_power_5g.html": {
-      "path": "dist/product/motorola_g57_power_5g.html",
-      "sha256": "801abb1583db8fac7e40a7227eb905c46c59c049ad407030b68341b0ad348b17"
-    },
-    "dist::dist/product/motorola_g57_power_5g/index.html": {
-      "path": "dist/product/motorola_g57_power_5g/index.html",
-      "sha256": "801abb1583db8fac7e40a7227eb905c46c59c049ad407030b68341b0ad348b17"
-    },
-    "dist::dist/product/motorola_g67_power_5g.html": {
-      "path": "dist/product/motorola_g67_power_5g.html",
-      "sha256": "4e247ddff168f7a1f97d62640072aa3cf30ace25cf579db4e9b5f53ea7d41b84"
-    },
-    "dist::dist/product/motorola_g67_power_5g/index.html": {
-      "path": "dist/product/motorola_g67_power_5g/index.html",
-      "sha256": "4e247ddff168f7a1f97d62640072aa3cf30ace25cf579db4e9b5f53ea7d41b84"
-    },
-    "dist::dist/product/nubia_a76_5g.html": {
-      "path": "dist/product/nubia_a76_5g.html",
-      "sha256": "0ad031d258f98d3faadd4959f27598d62b61576a356d653677ac58e052a02a5d"
-    },
-    "dist::dist/product/nubia_a76_5g/index.html": {
-      "path": "dist/product/nubia_a76_5g/index.html",
-      "sha256": "0ad031d258f98d3faadd4959f27598d62b61576a356d653677ac58e052a02a5d"
-    },
-    "dist::dist/product/oppo_a5i.html": {
-      "path": "dist/product/oppo_a5i.html",
-      "sha256": "d54fc9ddba018b3ee424477ec7d8faa756c43fb2b920e8b880dd70d1f8b8ad34"
-    },
-    "dist::dist/product/oppo_a5i/index.html": {
-      "path": "dist/product/oppo_a5i/index.html",
-      "sha256": "d54fc9ddba018b3ee424477ec7d8faa756c43fb2b920e8b880dd70d1f8b8ad34"
-    },
-    "dist::dist/product/oppo_find_x9.html": {
-      "path": "dist/product/oppo_find_x9.html",
-      "sha256": "93cd99ff8296e14d645184451f9677eb5278ebf3eba81c6473d0e2b75e5e1da2"
-    },
-    "dist::dist/product/oppo_find_x9/index.html": {
-      "path": "dist/product/oppo_find_x9/index.html",
-      "sha256": "93cd99ff8296e14d645184451f9677eb5278ebf3eba81c6473d0e2b75e5e1da2"
-    },
-    "dist::dist/product/oppo_pad_se.html": {
-      "path": "dist/product/oppo_pad_se.html",
-      "sha256": "2c6b8df394052e66d0ff17409c356eb0a786986003dc69660acfea48a15a737f"
-    },
-    "dist::dist/product/oppo_pad_se/index.html": {
-      "path": "dist/product/oppo_pad_se/index.html",
-      "sha256": "2c6b8df394052e66d0ff17409c356eb0a786986003dc69660acfea48a15a737f"
-    },
-    "dist::dist/product/oppo_reno15_5g.html": {
-      "path": "dist/product/oppo_reno15_5g.html",
-      "sha256": "e92c24b07052f400c8cf4119571b6b6e7804578b2be20e05db33590ff799bf29"
-    },
-    "dist::dist/product/oppo_reno15_5g/index.html": {
-      "path": "dist/product/oppo_reno15_5g/index.html",
-      "sha256": "e92c24b07052f400c8cf4119571b6b6e7804578b2be20e05db33590ff799bf29"
-    },
-    "dist::dist/product/pc_rakitan_intel_core_i3_8100.html": {
-      "path": "dist/product/pc_rakitan_intel_core_i3_8100.html",
-      "sha256": "dc7840ddfd01dc7fe7023230a13e9ab0b883fcf8d745cd4699332b3e83a59e2b"
-    },
-    "dist::dist/product/pc_rakitan_intel_core_i3_8100/index.html": {
-      "path": "dist/product/pc_rakitan_intel_core_i3_8100/index.html",
-      "sha256": "dc7840ddfd01dc7fe7023230a13e9ab0b883fcf8d745cd4699332b3e83a59e2b"
-    },
-    "dist::dist/product/poco_x7_pro.html": {
-      "path": "dist/product/poco_x7_pro.html",
-      "sha256": "8f3927c61eb0b0f79c10aa4af63b2027f7d5856f290e6e66489ceb28888f175a"
-    },
-    "dist::dist/product/poco_x7_pro/index.html": {
-      "path": "dist/product/poco_x7_pro/index.html",
-      "sha256": "8f3927c61eb0b0f79c10aa4af63b2027f7d5856f290e6e66489ceb28888f175a"
-    },
-    "dist::dist/product/realme_14t_5g.html": {
-      "path": "dist/product/realme_14t_5g.html",
-      "sha256": "8c8ef025ff4d46749fc3c3086c98f5896be472914d1f57799bf8417061ffc34e"
-    },
-    "dist::dist/product/realme_14t_5g/index.html": {
-      "path": "dist/product/realme_14t_5g/index.html",
-      "sha256": "8c8ef025ff4d46749fc3c3086c98f5896be472914d1f57799bf8417061ffc34e"
-    },
-    "dist::dist/product/realme_note_80.html": {
-      "path": "dist/product/realme_note_80.html",
-      "sha256": "d9c0b271045d589cf45954bf2495d2154c3f71e33f032babff226231520d683b"
-    },
-    "dist::dist/product/realme_note_80/index.html": {
-      "path": "dist/product/realme_note_80/index.html",
-      "sha256": "d9c0b271045d589cf45954bf2495d2154c3f71e33f032babff226231520d683b"
+      "sha256": "a233ffd0b25fdf58d69c704d39e22b7ccc1c019cd89404b1dc4672f6b1b248d2"
     },
     "dist::dist/product/redmi_note_14_5g.html": {
       "path": "dist/product/redmi_note_14_5g.html",
-      "sha256": "8372408da3fb99af0bcaedffcf44013b3f86d5421653fe6cbca4dd13112d0bea"
+      "sha256": "862868cd3eb02f0441a755c7bf7e07f8bf0ba7df06238c9458f8b0232f16db42"
     },
     "dist::dist/product/redmi_note_14_5g/index.html": {
       "path": "dist/product/redmi_note_14_5g/index.html",
-      "sha256": "8372408da3fb99af0bcaedffcf44013b3f86d5421653fe6cbca4dd13112d0bea"
-    },
-    "dist::dist/product/samsung_a05s.html": {
-      "path": "dist/product/samsung_a05s.html",
-      "sha256": "5701c64f12694852e9a52327263105c2a4dfcfe85af55275460c3386b2b54c38"
-    },
-    "dist::dist/product/samsung_a05s/index.html": {
-      "path": "dist/product/samsung_a05s/index.html",
-      "sha256": "5701c64f12694852e9a52327263105c2a4dfcfe85af55275460c3386b2b54c38"
-    },
-    "dist::dist/product/samsung_galaxy_a07_lte.html": {
-      "path": "dist/product/samsung_galaxy_a07_lte.html",
-      "sha256": "5955b3bc9e5f1c36a971264532da199410466a6f1cf3e47bbf0502f902485883"
-    },
-    "dist::dist/product/samsung_galaxy_a07_lte/index.html": {
-      "path": "dist/product/samsung_galaxy_a07_lte/index.html",
-      "sha256": "5955b3bc9e5f1c36a971264532da199410466a6f1cf3e47bbf0502f902485883"
-    },
-    "dist::dist/product/samsung_galaxy_a17_5g.html": {
-      "path": "dist/product/samsung_galaxy_a17_5g.html",
-      "sha256": "dc5fa39dee95c2e39d91c185dab92e76fba50b62a3f9f2641eb91b8cfca1c800"
-    },
-    "dist::dist/product/samsung_galaxy_a17_5g/index.html": {
-      "path": "dist/product/samsung_galaxy_a17_5g/index.html",
-      "sha256": "dc5fa39dee95c2e39d91c185dab92e76fba50b62a3f9f2641eb91b8cfca1c800"
-    },
-    "dist::dist/product/samsung_galaxy_a36.html": {
-      "path": "dist/product/samsung_galaxy_a36.html",
-      "sha256": "1d57e6cd7a209bdc1e9a6e029a34c5a59924cc59a0d6178a826ef06662b81add"
-    },
-    "dist::dist/product/samsung_galaxy_a36/index.html": {
-      "path": "dist/product/samsung_galaxy_a36/index.html",
-      "sha256": "1d57e6cd7a209bdc1e9a6e029a34c5a59924cc59a0d6178a826ef06662b81add"
-    },
-    "dist::dist/product/samsung_galaxy_a37_5g.html": {
-      "path": "dist/product/samsung_galaxy_a37_5g.html",
-      "sha256": "7c4d6d365085e43dca2a1d4953e5d64006715585fbf3beb82d15c01bf48e9dfe"
-    },
-    "dist::dist/product/samsung_galaxy_a37_5g/index.html": {
-      "path": "dist/product/samsung_galaxy_a37_5g/index.html",
-      "sha256": "7c4d6d365085e43dca2a1d4953e5d64006715585fbf3beb82d15c01bf48e9dfe"
-    },
-    "dist::dist/product/samsung_galaxy_a57_5g.html": {
-      "path": "dist/product/samsung_galaxy_a57_5g.html",
-      "sha256": "658e3122d33773c93389a1464e763ea34d926d73f304dec613db214982626308"
-    },
-    "dist::dist/product/samsung_galaxy_a57_5g/index.html": {
-      "path": "dist/product/samsung_galaxy_a57_5g/index.html",
-      "sha256": "658e3122d33773c93389a1464e763ea34d926d73f304dec613db214982626308"
-    },
-    "dist::dist/product/samsung_galaxy_s23_plus.html": {
-      "path": "dist/product/samsung_galaxy_s23_plus.html",
-      "sha256": "86a96d2128659ec693f78c4839e6b34af80a4632fca28b5648d3417b2423102f"
-    },
-    "dist::dist/product/samsung_galaxy_s23_plus/index.html": {
-      "path": "dist/product/samsung_galaxy_s23_plus/index.html",
-      "sha256": "86a96d2128659ec693f78c4839e6b34af80a4632fca28b5648d3417b2423102f"
-    },
-    "dist::dist/product/samsung_galaxy_s25.html": {
-      "path": "dist/product/samsung_galaxy_s25.html",
-      "sha256": "5f52a39a058a00af2da1899c8b865f84a86857375f6f841df2b96c245475ae03"
-    },
-    "dist::dist/product/samsung_galaxy_s25/index.html": {
-      "path": "dist/product/samsung_galaxy_s25/index.html",
-      "sha256": "5f52a39a058a00af2da1899c8b865f84a86857375f6f841df2b96c245475ae03"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s10_fe.html": {
-      "path": "dist/product/samsung_galaxy_tab_s10_fe.html",
-      "sha256": "5dea026c483fd366f73c84e451160a5d312988148984d1436ef434974fa0c3c0"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s10_fe/index.html": {
-      "path": "dist/product/samsung_galaxy_tab_s10_fe/index.html",
-      "sha256": "5dea026c483fd366f73c84e451160a5d312988148984d1436ef434974fa0c3c0"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s10_lite.html": {
-      "path": "dist/product/samsung_galaxy_tab_s10_lite.html",
-      "sha256": "f1e35805d5760840415e53dcdc8d265deeeacc97434e2a5b901189f23653a68a"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s10_lite/index.html": {
-      "path": "dist/product/samsung_galaxy_tab_s10_lite/index.html",
-      "sha256": "f1e35805d5760840415e53dcdc8d265deeeacc97434e2a5b901189f23653a68a"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s9_fe.html": {
-      "path": "dist/product/samsung_galaxy_tab_s9_fe.html",
-      "sha256": "f0066daec4dcc93ac301bcb61dc1dcaf0d4b3180a73fe4d0d46c5df55a7b2a92"
-    },
-    "dist::dist/product/samsung_galaxy_tab_s9_fe/index.html": {
-      "path": "dist/product/samsung_galaxy_tab_s9_fe/index.html",
-      "sha256": "f0066daec4dcc93ac301bcb61dc1dcaf0d4b3180a73fe4d0d46c5df55a7b2a92"
-    },
-    "dist::dist/product/samsung_s23_ultra.html": {
-      "path": "dist/product/samsung_s23_ultra.html",
-      "sha256": "554e7ac0f088d002e2fabf3f7f517e1db76827f5b18631b412109bd5f6f61547"
-    },
-    "dist::dist/product/samsung_s23_ultra/index.html": {
-      "path": "dist/product/samsung_s23_ultra/index.html",
-      "sha256": "554e7ac0f088d002e2fabf3f7f517e1db76827f5b18631b412109bd5f6f61547"
-    },
-    "dist::dist/product/sandisk_portable_ssd_e30.html": {
-      "path": "dist/product/sandisk_portable_ssd_e30.html",
-      "sha256": "04db600a08633f9ab63d368fca48ba6011f071f35dc07c2ef6f593c2bf61f8ef"
-    },
-    "dist::dist/product/sandisk_portable_ssd_e30/index.html": {
-      "path": "dist/product/sandisk_portable_ssd_e30/index.html",
-      "sha256": "04db600a08633f9ab63d368fca48ba6011f071f35dc07c2ef6f593c2bf61f8ef"
-    },
-    "dist::dist/product/skintific_5x_ceramide_barrier_moisture_gel.html": {
-      "path": "dist/product/skintific_5x_ceramide_barrier_moisture_gel.html",
-      "sha256": "2665dd5db18acfe1afcc10caae6cd076d13fb8c1922630b8f8bb904b167db52c"
-    },
-    "dist::dist/product/skintific_5x_ceramide_barrier_moisture_gel/index.html": {
-      "path": "dist/product/skintific_5x_ceramide_barrier_moisture_gel/index.html",
-      "sha256": "2665dd5db18acfe1afcc10caae6cd076d13fb8c1922630b8f8bb904b167db52c"
-    },
-    "dist::dist/product/sony_ps5.html": {
-      "path": "dist/product/sony_ps5.html",
-      "sha256": "b863a9edca77748312f897e02f28d1ef4b586bd34174560e3544800c0f35c71e"
-    },
-    "dist::dist/product/sony_ps5/index.html": {
-      "path": "dist/product/sony_ps5/index.html",
-      "sha256": "b863a9edca77748312f897e02f28d1ef4b586bd34174560e3544800c0f35c71e"
-    },
-    "dist::dist/product/tecno_camon_50.html": {
-      "path": "dist/product/tecno_camon_50.html",
-      "sha256": "a62fb64590f78ff3e4948cefed02b12afc25f4326c17d2a2204e3f829e3d29eb"
-    },
-    "dist::dist/product/tecno_camon_50/index.html": {
-      "path": "dist/product/tecno_camon_50/index.html",
-      "sha256": "a62fb64590f78ff3e4948cefed02b12afc25f4326c17d2a2204e3f829e3d29eb"
-    },
-    "dist::dist/product/tecno_camon_50_pro_5g.html": {
-      "path": "dist/product/tecno_camon_50_pro_5g.html",
-      "sha256": "778754096943a5f6b95730b27133c2b93c71074fe555881f7678cc74be74af26"
-    },
-    "dist::dist/product/tecno_camon_50_pro_5g/index.html": {
-      "path": "dist/product/tecno_camon_50_pro_5g/index.html",
-      "sha256": "778754096943a5f6b95730b27133c2b93c71074fe555881f7678cc74be74af26"
-    },
-    "dist::dist/product/tecno_pova_7_5g.html": {
-      "path": "dist/product/tecno_pova_7_5g.html",
-      "sha256": "0fab0fcd0434f79b867159375d88a2e110d802db7169c407fb2b2e4c0afe6465"
-    },
-    "dist::dist/product/tecno_pova_7_5g/index.html": {
-      "path": "dist/product/tecno_pova_7_5g/index.html",
-      "sha256": "0fab0fcd0434f79b867159375d88a2e110d802db7169c407fb2b2e4c0afe6465"
-    },
-    "dist::dist/product/vivo_v29e_5g.html": {
-      "path": "dist/product/vivo_v29e_5g.html",
-      "sha256": "094c65bd33f803f73eb12aca60bbd6cda8fc0a282f613b986730726711589745"
-    },
-    "dist::dist/product/vivo_v29e_5g/index.html": {
-      "path": "dist/product/vivo_v29e_5g/index.html",
-      "sha256": "094c65bd33f803f73eb12aca60bbd6cda8fc0a282f613b986730726711589745"
-    },
-    "dist::dist/product/vivo_y19s_pro.html": {
-      "path": "dist/product/vivo_y19s_pro.html",
-      "sha256": "046ac14c078ee50c57ed2bf11a39bf95f12cc250bb469fb611f652812f0b2744"
-    },
-    "dist::dist/product/vivo_y19s_pro/index.html": {
-      "path": "dist/product/vivo_y19s_pro/index.html",
-      "sha256": "046ac14c078ee50c57ed2bf11a39bf95f12cc250bb469fb611f652812f0b2744"
-    },
-    "dist::dist/product/vivo_y400.html": {
-      "path": "dist/product/vivo_y400.html",
-      "sha256": "6c6571785eafcaaabee6d10346ae178f1da5a8b739f2c730f73f3149e39fc03a"
-    },
-    "dist::dist/product/vivo_y400/index.html": {
-      "path": "dist/product/vivo_y400/index.html",
-      "sha256": "6c6571785eafcaaabee6d10346ae178f1da5a8b739f2c730f73f3149e39fc03a"
-    },
-    "dist::dist/product/xiaomi_15t.html": {
-      "path": "dist/product/xiaomi_15t.html",
-      "sha256": "66f4edefa5cd21a881d3cb003b0668230c2a4799a1ad6531b56f1ed9b3a08477"
-    },
-    "dist::dist/product/xiaomi_15t/index.html": {
-      "path": "dist/product/xiaomi_15t/index.html",
-      "sha256": "66f4edefa5cd21a881d3cb003b0668230c2a4799a1ad6531b56f1ed9b3a08477"
-    },
-    "dist::dist/product/xiaomi_17t.html": {
-      "path": "dist/product/xiaomi_17t.html",
-      "sha256": "42219e5b6710bea2268c3a70d27fb83f14deac15e97cb3dc3f9d535470c5769d"
-    },
-    "dist::dist/product/xiaomi_17t/index.html": {
-      "path": "dist/product/xiaomi_17t/index.html",
-      "sha256": "42219e5b6710bea2268c3a70d27fb83f14deac15e97cb3dc3f9d535470c5769d"
-    },
-    "dist::dist/product/xiaomi_redmi_15.html": {
-      "path": "dist/product/xiaomi_redmi_15.html",
-      "sha256": "03de7279adb77298e2937652ac3220bf34cfa8a71a82535b861fc0b964c1a47e"
-    },
-    "dist::dist/product/xiaomi_redmi_15/index.html": {
-      "path": "dist/product/xiaomi_redmi_15/index.html",
-      "sha256": "03de7279adb77298e2937652ac3220bf34cfa8a71a82535b861fc0b964c1a47e"
-    },
-    "dist::dist/product/xiaomi_redmi_a7_pro.html": {
-      "path": "dist/product/xiaomi_redmi_a7_pro.html",
-      "sha256": "99490e1da930c62a80aba1101ae5ade9c2f98b0154cfaaf6e772b455487a8d7d"
-    },
-    "dist::dist/product/xiaomi_redmi_a7_pro/index.html": {
-      "path": "dist/product/xiaomi_redmi_a7_pro/index.html",
-      "sha256": "99490e1da930c62a80aba1101ae5ade9c2f98b0154cfaaf6e772b455487a8d7d"
-    },
-    "dist::dist/product/xiaomi_redmi_note_13_5g.html": {
-      "path": "dist/product/xiaomi_redmi_note_13_5g.html",
-      "sha256": "b7e7123d7ccb7d1e294a86eda05ae6c1901bdebc1e0fd443df24fa2127a72ed7"
-    },
-    "dist::dist/product/xiaomi_redmi_note_13_5g/index.html": {
-      "path": "dist/product/xiaomi_redmi_note_13_5g/index.html",
-      "sha256": "b7e7123d7ccb7d1e294a86eda05ae6c1901bdebc1e0fd443df24fa2127a72ed7"
-    },
-    "dist::dist/product/xiaomi_redmi_pad_2.html": {
-      "path": "dist/product/xiaomi_redmi_pad_2.html",
-      "sha256": "c89e6207edd499b8ff110bcdf507c4c7e4d3ef3c0df84406b1f85d8def615793"
-    },
-    "dist::dist/product/xiaomi_redmi_pad_2/index.html": {
-      "path": "dist/product/xiaomi_redmi_pad_2/index.html",
-      "sha256": "c89e6207edd499b8ff110bcdf507c4c7e4d3ef3c0df84406b1f85d8def615793"
-    },
-    "dist::dist/product/zte_nubia_v80_max.html": {
-      "path": "dist/product/zte_nubia_v80_max.html",
-      "sha256": "261d20070b54c37f2f683aa914557541cc51d4c99c647987cca6309ae617fcd6"
-    },
-    "dist::dist/product/zte_nubia_v80_max/index.html": {
-      "path": "dist/product/zte_nubia_v80_max/index.html",
-      "sha256": "261d20070b54c37f2f683aa914557541cc51d4c99c647987cca6309ae617fcd6"
+      "sha256": "862868cd3eb02f0441a755c7bf7e07f8bf0ba7df06238c9458f8b0232f16db42"
     },
     "dist::dist/static/carousels/xiaomi-redmi-note-13/slide_01.webp": {
       "path": "dist/static/carousels/xiaomi-redmi-note-13/slide_01.webp",
@@ -1607,7 +516,7 @@
     "dist_smoke_audit": "PASSED (headers, redirects, zero-leakage, zero-external-assets)"
   },
   "service_boundaries": [
-    "Data snapshot statis per 2026-11-01 s.d. 2026-11-08; bukan agregator real-time",
+    "Data snapshot statis per 2026-11-08; bukan agregator real-time",
     "Form AI consultation dan request produk diatur mode non-aktif/coming-soon (tanpa submission uncoordinated)",
     "Tidak ada auto-push, auto-deploy, scheduler background, atau perubahan DB produksi"
   ]
